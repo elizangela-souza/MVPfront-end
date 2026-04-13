@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&family=Caveat+Brush&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://cdn-uicons.flaticon.com/4.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css');
+
+body {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+}
+
+.banner {
+    display: flex;
+    justify-content: center;
+    background-color: #c7c5c5;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #8d8a8a;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: 'Aldrich', Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    color: rgb(238, 233, 233);
+    font-size: x-large;
+    cursor: pointer;
+}
+
+nav a:hover {
+     color: #046bda;
+}
+
+.apresentacao {
+    background-color: #bfe7c9;
+    border: 2px solid #aaa;
+    border-radius: 2px;
+}
+
+.centralizar {
+    margin-left: 150px;
+    margin-right: 150px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+h1, h2 {
+    font-family: 'Aldrich', Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+}
+
+h3 {
+    font-family: "Caveat Brush", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: xx-large;
+    margin: 8%;
+}
+
+p {
+    font-family: 'Funnel Sans', Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: large;
+}
+
+.fonteOrientacao {
+    font-family: 'Funnel Sans', Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: large;
+}
+
+.observacao {
+    display: flex;          
+    align-items: center;    
+    gap: 5px;            
+}
+
+.observacao i {
+    font-size: 16px;
+    color: #007bff;           
+}
+
+.observacao p {
+    flex: 1;
+    margin: 0; 
+    color: #007bff;             
+}
+
+.motivacao {
+    display: flex;
+    border: 2px solid #aaa;
+    border-radius: 2px;  
+}
+
+.motivacao div {
+    flex: 1;                       
+    box-sizing: border-box; 
+}
+
+.motivacao h3 {
+    text-align: center;
+}
+
+.motivacao img {
+    max-width: 100%;        
+    max-height: 100%;           
+    display: block;       
+}
+
+
+footer {
+    background-color: #8d8a8a;
+    color: rgb(238, 233, 233);
+    text-align: center;
+    padding: 0;
+    bottom: 0;
+    width: 100%;
+    border: 2px solid #aaa;
+    border-radius: 2px; 
+}
+
+#registro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background: #f9f9f9;
+    border: 1px solid #ccc;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-family: 'Funnel Sans', Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-weight: bold;
+}
+
+input {
+    padding: 8px;
+    font-family: 'Funnel Sans', Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    width: 400px;
+}
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.botoesStyle {
+     cursor: pointer;
+}
+
+.botoesStyle:hover {
+    color: #007bff;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 14px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    width: 100px;
+    cursor: pointer;
+}
+
+.btn-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.btn-icon:hover {
+    color: #007bff;
+}
+
+.tableStyle {
+    width: 60%;
+    border-collapse: separate;
+    margin: 20px auto;
+    background-color: #f9f9f9;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+#table_cooperado {
+    display: none;
+}
+
+#table_material {
+    display: none;
+}
+
+#table_triagem {
+    display: none;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: center;
+    font-family: 'Funnel Sans', Georgia, 'Times New Roman', Times, serif;
+}
+
+th {
+    background-color:#8bbb97;
+}
+
+tr:nth-child(even) {
+    background-color: #d4d3d3;
+}
+
+#editMatricula[readonly] {
+    background-color: #e0e0e0;
+    color: #555;
+    border: 1px solid #ccc;/
+}
+
+#editCodigo[readonly] {
+    background-color: #e0e0e0;
+    color: #555;
+    border: 1px solid #ccc;/
+}
+
+#dados_cooperado {
+    display: none;
+}
+
+#dados_material {
+    display: none;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+}
+
+.cardStyle {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 20px;
+    max-width: 400px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.cardStyle h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.cardStyle p {
+    margin: 8px 0;
+}

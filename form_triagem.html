@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Registrar Material</title>
+</head>
+<body>
+  <header>
+      <div class="banner">
+          <img src="img/logo.png" class="logo" alt="Logo escrita Cooperativa de reciclagem">
+      </div>
+      <nav>
+          <ul>
+              <li><a href="index.html">Início</a></li>
+              <li><a href="form_cooperado.html">Cooperados/as</a></li>
+              <li><a href="form_materiais.html">Estoque</a></li>
+              <li><a href="form_triagem.html">Triagem</a></li>
+          </ul>  
+      </nav>
+  </header>  
+  <section id="registro">
+    <h2>Registrar triagem</h2>
+    <form id="form_triagem">
+      <label for="id_cooperado">Mátricula do cooperado que realizou a triagem:</label>
+      <input type="text" id="id_cooperado" name="id_cooperado" placeholder="CXXXXXX" maxlength="6" required>
+
+      <label for="id_material">Código do Material Reciclável:</label>
+      <select id="id_material" name="id_material" required>
+        <option value="">Selecione...</option>
+        <option value="100">100</option>
+        <option value="200">200</option>
+        <option value="300">300</option>
+        <option value="400">400</option>
+        <option value="500">500</option>
+      </select>
+
+      <label for="data_triagem">Data da Triagem:</label>
+      <input type="date" id="data_triagem" name="data_triagem" required min="1900-01-01" max="3000-12-31">
+
+      <label for="kg_material">Quantidade (Kg) do material triado:</label>
+      <input type="number" id="kg_material" name="kg_material" min="0" step="0.1" required>
+
+      <div class="botoes">
+        <button type="button" onclick="newTriagem()" class="botoesStyle">Registrar</button>
+        <button type="reset" class="botoesStyle">Limpar</button>
+      </div>  
+    </form>
+  </section>
+  <section id="registro">
+      <thead>
+        <table id="table_triagem" class="tableStyle">
+          <tr>
+              <th>Matrícula do Cooperado</th>
+              <th>Código do material</th>
+              <th>Data da triagem</th>
+              <th>Quantidade (Kg)</th>
+            </tr>
+        </table>
+      </thead>    
+      <tbody></tbody>        
+    </section>
+  <script src="scripts.js"></script>
+</body>
+</html>

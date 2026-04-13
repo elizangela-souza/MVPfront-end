@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Registrar Cooperado</title>
+</head>
+<body>
+    <header>
+        <div class="banner">
+            <img src="img/logo.png" class="logo" alt="Logo escrita Cooperativa de reciclagem">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="form_cooperado.html">Cooperados/as</a></li>
+                <li><a href="form_materiais.html">Estoque</a></li>
+                <li><a href="form_triagem.html">Triagem</a></li>
+            </ul>  
+        </nav>
+    </header>  
+    <section id="registro">
+        <h2>Registrar Cooperado/a</h2>
+        <form id="form_cooperado">
+            <label for="nome">Cooperado/a:</label>
+            <input type="text" id="nome" name="nome" placeholder="Nome completo" required>
+
+            <label for="matricula">Matrícula:</label>
+            <input type="text" id="matricula" name="matricula" placeholder="CXXXXXX" required maxlength="6">
+
+            <label for="cpf">CPF:</label>
+            <input type="text" id="cpf" name="cpf" placeholder="Somente números" required  maxlength="11">
+
+            <label for="data_nascimento">Data de nascimento:</label>
+            <input type="date" id="data_nascimento" name="data_nascimento" required min="1900-01-01" max="3000-12-31">
+
+            <label for="telefone">Telefone:</label>
+            <input type="text" id="telefone" name="telefone" placeholder="(99)99999-9999" required pattern="\(\d{2}\)\d{5}-\d{4}" maxlength="14">
+            
+            <div class="botoes">
+                <button type="button" onclick="newCooperado()" class="botoesStyle">Registrar</button>
+                <button type="reset" class="botoesStyle">Limpar</button>
+            </div>           
+        </form>
+    </section>
+    <section id="registro">
+        <table id="table_cooperado" class="tableStyle">
+            <thead>
+                <tr>
+                    <th>Matrícula</th>
+                    <th>Nome</th>
+                    <th>CPF</th>
+                    <th>Data de nascimento</th>
+                    <th>Telefone</th>
+                    <th>Excluir</th>
+                    <th>Editar</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </section>
+    <script src="scripts.js"></script>
+</body>
+</html>
+</html>

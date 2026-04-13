@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Registrar Material</title>
+</head>
+<body>
+  <header>
+      <div class="banner">
+          <img src="img/logo.png" class="logo" alt="Logo escrita Cooperativa de reciclagem">
+      </div>
+      <nav>
+          <ul>
+              <li><a href="index.html">Início</a></li>
+              <li><a href="form_cooperado.html">Cooperados/as</a></li>
+              <li><a href="form_materiais.html">Estoque</a></li>
+              <li><a href="form_triagem.html">Triagem</a></li>
+          </ul>  
+      </nav>
+  </header>  
+  <section id="registro">
+    <h2>Registrar Materiais Recicláveis</h2>
+    <form id="form_material">
+      <label for="codigo">Codigo identificador:</label>
+      <select id="codigo" name="codigo" required>
+        <option value="">Selecione...</option>
+        <option value="100">100</option>
+        <option value="200">200</option>
+        <option value="300">300</option>
+        <option value="400">400</option>
+        <option value="500">500</option>
+      </select>
+
+      <label for="categoria">Categoria:</label>
+      <select id="categoria" name="categoria" required>
+        <option value="">Selecione...</option>
+        <option value="Papel">Papel/Papelão</option>
+        <option value="Plástico">Plástico</option>
+        <option value="Vidro">Vidro</option>
+        <option value="Metal">Metal</option>
+        <option value="Embalagem multicamada">Embalagem multicamada</option>
+      </select>
+
+      <label for="quantidade_kg">Quantidade (kg):</label>
+      <input type="number" id="quantidade_kg" name="quantidade_kg" min="0" step="0.1">
+
+      <label for="valor_kg">Valor($) por Kg:</label>
+      <input type="number" id="valor_kg" name="valor_kg" min="0" required>
+
+      <div class="botoes">
+        <button type="submit" onclick="newMaterial()" class="botoesStyle">Registrar</button>
+        <button type="reset" class="botoesStyle">Limpar</button>
+      </div>  
+    </form>
+  </section>
+  <section id="registro">
+    <thead>
+      <table id="table_material" class="tableStyle">
+          <tr>
+              <th>Código</th>
+              <th>Categoria</th>
+              <th>Quantidade (Kg)</th>
+              <th>Valor por Kg</th>
+              <th>Excluir</th>
+              <th>Editar</th>
+          </tr>
+        </table>
+    </thead>
+    <tbody></tbody>
+    </section>
+  <script src="scripts.js"></script>
+</body>
+</html>

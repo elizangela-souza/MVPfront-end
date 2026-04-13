@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Editar Cooperado</title>
+</head>
+<body>
+    <header>
+        <div class="banner">
+            <img src="img/logo.png" class="logo" alt="Logo escrita Cooperativa de reciclagem">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="form_cooperado.html">Cooperados/as</a></li>
+                <li><a href="form_materiais.html">Estoque</a></li>
+                <li><a href="form_triagem.html">Triagem</a></li>
+            </ul>  
+        </nav>
+    </header>  
+    <section id="registro">
+        <h2>Editar Cooperado/a</h2>
+        <form id="form_editar_cooperado">
+            <label for="matricula">Matrícula:</label>
+            <label>
+            <input type="text" id="editMatricula" name="matricula" readonly>
+            </label>
+            <label for="nome">Cooperado/a:</label>
+            <input type="text" id="editNome" name="nome" placeholder="Nome completo" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="text" id="editTelefone" name="telefone" placeholder="(99)99999-9999" required pattern="\(\d{2}\)\d{5}-\d{4}" maxlength="14">
+            
+            <div class="botoes">
+                <button type="button" onclick="putCooperado()" class="botoesStyle">Editar</button>
+                <button type="reset" class="botoesStyle">Limpar</button>
+            </div>           
+        </form>
+    </section>
+    <div class="card">
+        <section id="dados_cooperado" class="cardStyle"></section>
+    </div>  
+    <script src="scripts.js"></script>
+</body>
+</html>
